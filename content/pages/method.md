@@ -19,7 +19,7 @@ A monitor collects new records from each source for the edition's period. Its co
 | Bluesky, Hacker News | Public search APIs | Links under discussion, with engagement counts |
 | X, and sites with no feed | Web search during drafting | Leads |
 
-Each record is scored by a keyword relevance filter, and duplicates are merged. Each edition reports the number of records scanned, the number passing the filter and the number of unique candidates. Engagement counts are used to find items and are not a selection criterion.
+Each record is scored by a keyword relevance filter, and duplicates are merged. Each edition reports the number of records scanned and the number of unique candidates. Engagement counts are used to find items and are not a selection criterion.
 
 ## 2. Shortlist
 
@@ -91,7 +91,7 @@ Assay's own text is available under CC BY 4.0.
 
 ## Data
 
-The site's contents are also published as files, for use by programs.
+The site's contents are also published as files for programs to read.
 
 | File | Holds |
 |---|---|

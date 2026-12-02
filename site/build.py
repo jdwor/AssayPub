@@ -465,7 +465,8 @@ def main():
         "shortlisted": [{k: str(s.get(k, "")) for k in ("well", "title", "url", "org", "date", "type", "beat", "note")}
                         for s in (e.get("shortlist") or [])],
         "followups": [followup_json(f) for f in e["followups"]],
-        "page": f"{site['url']}/editions/{e['slug']}/"} for e in editions], indent=1, default=str))
+        "page": f"{site['url']}/editions/{e['slug']}/"} for e in editions], indent=1, default=str)
+        .replace("@root/", f"{site['url']}/"))
     page("feed.xml", "feed.xml", works=sorted(works, key=lambda w: str(w["date"]), reverse=True)[:60])
     page("llms.txt", "llms.txt", works=works)
 

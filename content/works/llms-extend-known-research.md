@@ -1,5 +1,5 @@
 ---
-short: LLM ideas, old directions
+short: LLM ideas extend old directions
 title: Large Language Models Extend Known Research But Do Not Create New Research Directions
 authors:
 - Zhihua Liu

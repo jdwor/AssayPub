@@ -18,7 +18,7 @@ links:
 license: CC BY 4.0
 beat: infrastructure
 edition: '005'
-well: G1
+well: G2
 tier: notice
 importance: Notable
 novelty: New resource

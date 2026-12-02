@@ -1,5 +1,5 @@
 ---
-short: Sixteen agents, one error
+short: Fifteen agents share one error
 title: Divergent strategies and convergent outcomes in autonomous materials discovery
 authors:
 - Jihan Kim

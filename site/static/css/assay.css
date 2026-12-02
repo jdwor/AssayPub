@@ -77,10 +77,10 @@ a.d:hover, a.d:focus-visible, .d.hot { background: #fff; border-color: var(--ink
 a.d:focus-visible { outline-offset: 5px; }
 
 .items { display: flex; flex-wrap: wrap; gap: 0.1rem 1.3rem; align-items: baseline; min-width: 0; }
-.items .topic { flex-basis: 100%; opacity: 0.75; }
+.items .topic { flex-basis: 100%; opacity: 0.75; margin-bottom: 0.2rem; }
 .items .topic:hover, .items .topic:focus-visible { opacity: 1; text-decoration: underline; text-underline-offset: 0.2em; }
-.item { font-weight: 500; font-size: 1.06rem; line-height: 1.25; overflow-wrap: anywhere; }
-.item.lead { font-weight: 900; font-size: 1.28rem; letter-spacing: -0.015em; }
+.item { font-weight: 500; font-size: 1rem; line-height: 1.25; overflow-wrap: anywhere; }
+.item.lead { font-weight: 900; font-size: 1.18rem; letter-spacing: -0.015em; }
 .item i { font: 800 0.74rem var(--sans); font-stretch: 78%; font-style: normal; margin-right: 0.3rem; }
 .item:hover, .item:focus-visible, .item.hot { background: var(--ink); color: var(--cover); }
 .none { font-style: italic; opacity: 0.7; }
@@ -176,8 +176,9 @@ a.d:focus-visible { outline-offset: 5px; }
   .r > b { font-size: 2rem; }
   .r .dots { display: none; }
   .items { display: block; }
-  .items .topic { display: block; padding: 0.2rem 0 0.25rem; }
-  .item { display: grid; grid-template-columns: 1.7rem minmax(0, 1fr); align-items: baseline; padding: 0.42rem 0; }
+  .items .topic { display: block; padding: 0.2rem 0 0.25rem; margin-bottom: 0; }
+  .item { display: grid; grid-template-columns: 1.7rem minmax(0, 1fr); align-items: baseline; padding: 0.42rem 0; font-size: 1.06rem; }   /* the list keeps its size on a phone */
+  .item.lead { font-size: 1.28rem; }
   .item i { margin-right: 0; }
   .none { display: block; padding: 0.42rem 0; }
 
@@ -424,8 +425,9 @@ a.d:focus-visible { outline-offset: 5px; }
   .mast h1 { font-size: clamp(3rem, 6vw, 5.2rem); }
   .r { padding: 0.15rem 0; }
   .items { gap: 0 1.1rem; }
-  .item { font-size: 0.98rem; line-height: 1.2; }
-  .item.lead { font-size: 1.14rem; }
+  .items .topic { margin-bottom: 0.14rem; }
+  .item { font-size: 0.93rem; line-height: 1.2; }
+  .item.lead { font-size: 1.06rem; }
   .ednav { padding-top: 0.8rem; }
   .ednav a { padding: 0.3rem 0.15rem 0.24rem; font-size: 1.2rem; }
   .ednav b { font-size: 1.6rem; }

@@ -39,8 +39,8 @@ checked:
 - Quotations checked against the sources
 found_via: Research agent search.
 standfirst: OpenAI published ten results that it credits to an internal model, among them an explicit non-sofic group
-  and a disproof of Connes's rigidity conjecture, each with a Lean file. Outside review has found no confirmed error
-  so far. Two mathematicians said the announcement overstated the novelty and under-credited earlier work, and OpenAI
+  and a disproof of Connes's rigidity conjecture. Each result comes with a Lean file, and outside review has found
+  no confirmed error so far. Two mathematicians said the announcement overstated the novelty and under-credited earlier work, and OpenAI
   reissued the paper five days later.
 coi: The drafting model is made by Anthropic, a competitor of OpenAI. Critical statements are attributed to named
   sources and quoted.

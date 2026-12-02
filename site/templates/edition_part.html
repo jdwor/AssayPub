@@ -51,19 +51,6 @@
       </ul>
     </section>
     {% endif %}
-    {% if edition.sources %}
-    <section class="sec">
-      <h2>Sources scanned</h2>
-      <table class="tbl">
-        <thead><tr><th scope="col">Source</th><th scope="col" class="num">Records</th><th scope="col" class="num">Relevant</th></tr></thead>
-        <tbody>
-        {% for s in edition.sources|sort(attribute='scanned', reverse=true) %}
-          <tr><th scope="row">{{ s.name }}</th><td class="num">{{ '{:,}'.format(s.scanned) }}</td><td class="num">{{ '{:,}'.format(s.relevant) }}</td></tr>
-        {% endfor %}
-        </tbody>
-      </table>
-    </section>
-    {% endif %}
 
   {% elif part == 'selected' %}
     {# The edition's assessments as a list, by row: what the cover prints as short titles, in full. #}

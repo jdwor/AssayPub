@@ -1,5 +1,5 @@
 ---
-short: 68 Erdős problems, five resolved
+short: Model resolves two Erdős problems
 title: FrontierMath Erdős
 authors:
 - Tom Adamczewski

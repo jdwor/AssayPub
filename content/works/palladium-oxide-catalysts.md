@@ -42,7 +42,7 @@ standfirst: Lila Sciences reports that an automated search across 2,942 catalyst
 read: full
 ---
 
-Electrolyzers that split water in acid need oxygen-evolution catalysts that resist corrosion. Current ones use iridium or ruthenium, both scarce. Lila's platform combines sputter deposition, automated electrochemical testing and model-guided selection of the next experiments, with people moving samples between stations. The paper says it "iteratively evaluated the activity-stability trade-off of 2,942 catalysts across 53 material systems and 26 elements".
+Electrolyzers that split water in acid need oxygen-evolution catalysts that resist corrosion. Current ones use iridium or ruthenium, which are scarce. Lila's platform combines sputter deposition, automated electrochemical testing and model-guided selection of the next experiments, with people moving samples between stations. The paper says it "iteratively evaluated the activity-stability trade-off of 2,942 catalysts across 53 material systems and 26 elements".
 
 The best catalyst, a palladium oxide with small additions of indium and manganese, kept its overpotential below 0.5 V for 1,000 hours at 10 mA/cm² in sulfuric acid and retained 96% of its palladium. Unmodified palladium oxide passed 0.5 V after about 200 hours. The paper's analysis puts the catalyst at 99.91 atomic percent palladium, a platinum-group metal. The authors write that such catalysts "relax rather than eliminate the supply constraint".
 

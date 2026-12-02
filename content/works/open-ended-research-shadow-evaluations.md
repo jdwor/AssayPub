@@ -39,7 +39,7 @@ tier: notice
 importance: Notable
 novelty: New evidence
 evidence: Preliminary
-evidence_type: 'Expert-graded case studies: two research questions, five agent runs'
+evidence_type: Expert-graded case studies of two research questions, with five agent runs
 independence: Independent
 checked:
 - Main text read in full; appendices not read
@@ -54,6 +54,6 @@ read: full
 
 The study introduces what it calls shadow evaluations. An agent receives the central research question of a paper that is not yet public, so the answer cannot be in its training data or on the web, and the paper's authors grade the result as they would a conference submission. The two papers were NeurIPS 2026 submissions, one on the structure of language-model personas and one on detecting distribution shift in tabular foundation models. Each agent, Claude Opus 4.8 running on the OpenClaw scaffold, had six days, $3,000 in model credits, GPU time and web access.
 
-The authors scored the agents' papers 2 and 1 on a six-point scale, both rejections. The abstract reports: "The agents completed all of the engineering without human help, yet could not make substantial progress towards answering the research questions." The agents dropped their most ambitious hypotheses within the first ten hours on the basis of small experiments, did not change approach when their own AI reviewers kept returning rejections, and finished with more than half of their model budget unspent. The authors found no evidence that the agents misrepresented results. A repeat of one task with GPT-5.6 Sol and a different scaffold failed in similar ways.
+On a six-point scale the authors scored the agents' papers 2 and 1, and both scores are rejections. The abstract reports: "The agents completed all of the engineering without human help, yet could not make substantial progress towards answering the research questions." The agents dropped their most ambitious hypotheses within the first ten hours on the basis of small experiments, did not change approach when their own AI reviewers kept returning rejections, and finished with more than half of their model budget unspent. The authors found no evidence that the agents misrepresented results. A repeat of one task with GPT-5.6 Sol and a different scaffold failed in similar ways.
 
 The evidence is two papers and five runs, and the graders knew the work was written by AI and are coauthors of this study. The authors state these limits and add that some of them are publicly skeptical of near-term recursive self-improvement, which could affect how they designed and interpreted the study. The tasks were machine-learning research, so the result applies to other sciences only by analogy. The expert reviews are public, along with the agent logs for one of the two papers.

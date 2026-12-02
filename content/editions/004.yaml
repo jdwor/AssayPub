@@ -16,7 +16,7 @@ funnel:
 note: |-
   OpenAI released about 720 machine-written mathematical manuscripts at once, withdrew three the next day and revised 14 ({{openai-math-release}}). In the same month one algorithm, credited to Claude, refuted two central hypotheses about 3SUM and shortest paths, and within four weeks other groups had simplified and extended it ({{subquadratic-3sum-subcubic-apsp}}).
 
-  The 3SUM result was written up by two complexity theorists who took responsibility for it. In the bulk release, the Lean code for about 38 manuscripts does not state the paper's main theorem. A Prague group that ran its system on 3,800 open problems counts about 200 solved, four of them confirmed by the authors of the source papers ({{bolzano-automated-open-problems}}). arXiv, after a record 40,363 submissions in September, limited each submitter to two papers a month ({{fair-moderation-equitable-access-and-ai}}), and an analysis of its records found submissions outside computer science running 17% above trend since December 2025 ({{arxiv-apocalypse}}).
+  The 3SUM result was written up by two complexity theorists who took responsibility for it. In the bulk release, the Lean code for about 38 manuscripts does not state the paper's main theorem. A Prague group that ran its system on 3,800 open problems counts about 200 solved, of which the authors of the source papers confirmed four ({{bolzano-automated-open-problems}}). arXiv, after a record 40,363 submissions in September, limited each submitter to two papers a month ({{fair-moderation-equitable-access-and-ai}}), and an analysis of its records found submissions outside computer science running 17% above trend since December 2025 ({{arxiv-apocalypse}}).
 
   Where output could be measured against a standard, most of it was routine. Agents improved on the best published model on all 20 scientific benchmarks in one study, almost entirely by tuning and larger models ({{agents-climb-scientific-hills}}). Hypotheses written by language models lay far from existing papers and still inside directions the literature already covers ({{llms-extend-known-research}}). Shown an agent's plan beside a senior researcher's correction, four of five models preferred the agent's ({{scipivot-pi-judgment}}), and 114 of 135 agent-written papers failed an integrity check in a benchmark led by Carnegie Mellon ({{into-the-unknown}}). A Los Alamos essay argues that when reasoning is cheap, choosing questions, running experiments and validating claims set the pace ({{when-scientific-cognition-is-no-longer-scarce}}).
 
@@ -64,7 +64,7 @@ shortlist:
   date: '2026-10-07'
   type: essay
   beat: mathematics-theory
-  note: Scott Aaronson's account of OpenAI's release ({{openai-math-release}}), written the next day. It argues
+  note: Scott Aaronson wrote this account of OpenAI's release ({{openai-math-release}}) the next day. It argues
     against treating open problems as off limits to AI and reports that almost none of the proofs had yet been understood
     by a person.
   id: the-mathocalypse
@@ -246,8 +246,8 @@ shortlist:
   date: '2026-10-19'
   type: benchmark
   beat: infrastructure
-  note: A small Lean 4 benchmark of research-level statements taken from papers posted to arXiv in August 2026,
-    sourced from LemmaBench.
+  note: A small Lean 4 benchmark of research-level statements, drawn from LemmaBench and taken from papers posted
+    to arXiv in August 2026.
   id: formalarxiv
 - well: G4
   title: 'KAPPA: Checking the Proofs in Statistics Papers with Lean 4 and Language Model Agents'
@@ -312,4 +312,4 @@ shortlist:
     among them six funders and societies that will redistribute credits to researchers and six research institutions.
   id: ai-for-science-expands-to-foundations
 note_bio: |
-  In biology the volume was designs, and measurement was the step not taken. The distributed-bottleneck case is preclinical: 35,000 designs produced three IgE binders and twenty that strip it from cells, and the mouse result rests on seven treated animals at P = 0.057 by litter ({{anthropic-drug-development}}). Nine replayed optimization campaigns met their objectives wherever the property models were accurate on the chemistry proposed, and no compound was synthesized ({{magi-industrial-campaigns}}). Cropping targets cut folding time 88%, yet yeast display enriched the arms in a different order ({{epitope-excision-binder-design}}); restoring one matrix multiplication moved BRCA1 scoring from below chance to 0.869 ({{evo2-fp8-checkpoints}}).
+  In biology the volume was designs, and almost none of them were measured. The distributed-bottleneck case is preclinical: 35,000 designs produced three IgE binders and twenty that strip it from cells, and the mouse result rests on seven treated animals at P = 0.057 by litter ({{anthropic-drug-development}}). Nine replayed optimization campaigns met their objectives wherever the property models were accurate on the chemistry proposed, and no compound was synthesized ({{magi-industrial-campaigns}}). Cropping targets cut folding time 88%, yet yeast display enriched the arms in a different order ({{epitope-excision-binder-design}}); restoring one matrix multiplication moved BRCA1 scoring from below chance to 0.869 ({{evo2-fp8-checkpoints}}).

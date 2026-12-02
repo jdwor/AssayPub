@@ -1,5 +1,5 @@
 ---
-short: AI counterexamples, checked in Lean
+short: Checking AI counterexamples in Lean
 title: Human mathematicians are being outcounterexampled
 authors:
 - Kevin Buzzard

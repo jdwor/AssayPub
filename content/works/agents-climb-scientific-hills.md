@@ -43,7 +43,7 @@ claims:
 - claim: On each of 20 benchmarks, at least one of four agents improved on the reproduced best published model on
     held-out test data with no human intervention.
   status: supported
-  note: Each benchmark's figure is the best of four agents, from one run each. In the paper's second table Claude
+  note: Each benchmark's figure is the best of four agents, with one run per agent. In the paper's second table Claude
     Opus finishes below the starting model on two benchmarks and Codex on four.
 - claim: The gains come almost entirely from standard machine-learning engineering, and interventions specific to
     the scientific problem are rare.

@@ -56,5 +56,8 @@
 </footer>
 {% endblock %}
 <script src="{{ root }}static/js/assay.js" defer></script>
+{% if site.goatcounter %}{# Page-view counting (GoatCounter). The script counts nothing on localhost, a private address or a file:// page. #}
+<script data-goatcounter="{{ site.goatcounter }}" async src="//gc.zgo.at/count.js"></script>
+{% endif %}
 </body>
 </html>

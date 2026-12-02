@@ -3,74 +3,349 @@
 number: 5
 slug: '005'
 title: November 2026
+subject: Riemann
 cover: '#7dc7f0'
-dek: Work in AI for science released from November 1 to 16, 2026.
+dek: Work in AI for science released in November 2026.
 period:
 - '2026-11-01'
-- '2026-11-16'
-published: '2026-11-17'
+- '2026-11-30'
+published: '2026-12-01'
 status: draft
 funnel:
-  candidates: 311
+  scanned: 18106
+  relevant: 742
+  candidates: 667
+  sources:
+    arxiv:
+      scanned: 478
+      relevant: 478
+    biorxiv:
+      scanned: 6501
+      relevant: 114
+    nber:
+      scanned: 124
+      relevant: 1
+    feeds:
+      scanned: 576
+      relevant: 35
+    huggingface:
+      scanned: 8832
+      relevant: 14
+    github:
+      scanned: 3
+      relevant: 3
+    grants.gov:
+      scanned: 1000
+      relevant: 50
+    bluesky:
+      scanned: 560
+      relevant: 25
+    hackernews:
+      scanned: 32
+      relevant: 22
 note: |-
-  Both selections from the first half of November measure AI with AI. Anthropic's study of how researchers use Claude relies on language models to label 207,049 sessions and to score which research tasks AI can do ({{how-researchers-use-claude}}). A benchmark of AI peer reviewers plants 357 errors in 30 preprints and uses a panel of language models to decide which of them each reviewer caught ({{auditing-ai-peer-reviewers}}).
+  On November 20 Levent Alpöge of Anthropic released a Lean library of 17.4 million lines, written with Claude, that proves the Riemann hypothesis ({{riemann-hypothesis-lean-proof}}). Within a day the Lean and Mathlib organizations had certified both the statement and the proof. Alpöge published no written proof and says he has not mastered much of the mathematics around the argument.
 
-  Neither had much ground truth to check its instruments against. Anthropic tested its session classifier on transcripts written by a model, and its appendix says that "When no ground truth is available, validation of any classifier is inherently difficult." The benchmark's authors checked their panel against one person's judgments on a single paper, where the two agreed on 127 of 132.
+  The certification applied four tests that Kevin Buzzard had published on November 12 for machine-written Lean ({{and-the-proof-is-checked-in-lean}}). The first asks whether the formal statement is the intended one. For the Riemann hypothesis the statement was Mathlib's own, and outside groups rebuilt the proof on their machines. Three days later Anthropic and OpenAI each posted a proof that VP differs from VNP ({{vp-vnp-over-every-field}}, {{openai-math-november-additions}}), each with Lean code that its maker had checked. Anthropic's states the theorem through its own definitions of the two classes, and its README says no mathematician has checked the proof. OpenAI's notes on its ten new manuscripts list stated bounds that the Lean code does not cover. A Polymath project has begun to extract a readable proof of the Riemann hypothesis ({{g-r-h-polymath}}), and the Association for Human Mathematics objects that no person can take responsibility for the Lean one ({{ahm-statement-riemann-hypothesis}}).
+
+  Two agents beat an established method on more than 80 of 100 scored research problems, and a language-model judge traced nearly all of their methods to existing ones ({{ree-research-entrance-exam}}). A model that forecast it would settle 54 of 87 open conjectures settled nine ({{conjecture-calibration-study}}). In a physics laboratory, agents found pulse sequences that doubled a coherence time, and the physicists supplied the explanation ({{qora-robust-quantum-control}}). Asked to rank synthesis recipes, a model mostly chose the hotter one ({{llm-synthesis-recipe-ranking}}). Agents that edited the weights of climate emulators reduced three specific errors but improved no forecast by the margin set in advance ({{agents-edit-climate-emulator-weights}}).
 
   <!-- rows C and D -->
 
-  Anthropic finds, as Google's study did in September ({{ai-in-science-early-insights}}), that data analysis is the largest use of AI in research. It also finds that gathering data and generating hypotheses get less use than their share of researchers' time. The reviewer benchmark found that, given the same prompt, three frontier models differed by about 50 percentage points in the errors they detected.
+  OpenAI classified the messages of 1,819 academic scientists with a language model whose accuracy its report does not test. It found reading and writing at more than half of use ({{science-at-the-frontier-chatgpt}}), where Anthropic's study, which also classified by model, had data analysis first ({{how-researchers-use-claude}}). A study that finds ICLR reviewers repeating one another's criticisms nearly twice as often as a year earlier matched the criticisms with a model, and its two detectors put the machine-written share of those reviews at 17% and 63% ({{twice-told-critiques}}). Four philanthropies committed $70 million to 120 research positions in New York, on the argument that computing needs people to use it ({{empire-ai-fellowships}}).
 shortlist:
-- title: Biomolecular design through latent reasoning with RFD4-Proteina
-  url: https://doi.org/10.64898/2026.11.12.766037
-  org: Institute for Protein Design, University of Washington, with NVIDIA
-  date: '2026-11-15'
-  type: model
-  beat: life-sciences
-  note: A design model over a shared latent space covering standard and modified amino acids, sugars, DNA and RNA,
-    which the authors report beats all previous methods on in silico protein design benchmarks; the weights are
-    on Hugging Face as nvidia/RFD4-Proteina.
-  well: C1
-  id: biomolecular-design-through-latent-reasoning-wit
-- title: Agentic cheminformatics with Google Antigravity
-  url: https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/
-  org: Google DeepMind
+- title: Reimagining computational quantum research with AI scientists
+  url: https://arxiv.org/abs/2611.02833
+  org: ''
+  date: '2026-11-02'
+  type: paper
+  beat: autonomous-discovery
+  note: Turns 59 published papers in computational quantum science into reproduction tasks on which five agent systems
+    often failed, and reports that an agent which stores expert-verified repairs raised one model's score from 68%
+    to 85%.
+  well: A1
+  id: reimagining-computational-quantum-research-with-ai
+- title: 'Treating the Symptom, Missing the Cause: Anatomy of a Scientific Reasoning Failure'
+  url: https://arxiv.org/abs/2611.04473
+  org: ''
   date: '2026-11-03'
-  type: software
+  type: paper
+  beat: autonomous-discovery
+  note: In simulated regulatory systems with a hidden fault, seven language models restored the healthy state more
+    often than they identified the fault. Two Claude models rescued every system while diagnosing 55% and 35%.
+  well: A2
+  id: treating-the-symptom-missing-the-cause
+- title: 'ARE-bench: Benchmarking Agents'' Research Ability in Real-World Researcher Sessions and Workspaces'
+  url: https://arxiv.org/abs/2611.14364
+  org: ''
+  date: '2026-11-10'
+  type: benchmark
+  beat: autonomous-discovery
+  note: Seventy-five tasks rebuilt from researchers' own agent sessions and unfinished workspaces. Three models
+    that passed about 69% of tasks on delivery alone passed 28.4% to 40.0% once requirements carried over from the
+    project's history were checked.
+  well: A3
+  id: are-bench-benchmarking-agents-research-ability
+- title: Do Alice and Bob Dream of the Oracle? Wishful Cryptanalysis
+  url: https://arxiv.org/abs/2611.27729
+  org: ''
+  date: '2026-11-20'
+  type: paper
+  beat: mathematics-theory
+  note: A method for directing language-model agents at cryptanalysis with blinded verification, which the authors
+    report yielded thirteen verifiable practical results on Keccak and AES, among them the solution of a public
+    challenge open for fifteen years.
+  well: B2
+  id: do-alice-and-bob-dream-of-the-oracle
+- title: 'openai/math: manuscripts added on November 23 and 24, 2026'
+  url: https://github.com/openai/math/blob/HEAD/history.md
+  org: OpenAI
+  date: '2026-11-23'
+  type: dataset
+  beat: mathematics-theory
+  note: OpenAI added ten manuscripts from its internal model to its repository ({{openai-math-release}}) in two
+    days, among them a proof that VP differs from VNP, a matrix multiplication exponent of nine fourths and a strongly
+    polynomial algorithm for linear programming. OpenAI's notes list the stated bounds that its Lean code does not
+    prove.
+  well: B6
+  id: openai-math-november-additions
+- title: G.R.H. Polymath
+  url: https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/
+  org: Anurag Sahay, Will Sawin and Lior Silberman, on Terence Tao's blog
+  date: '2026-11-24'
+  type: initiative
+  beat: mathematics-theory
+  note: Opens a public Polymath project to validate the Lean proof of the Riemann hypothesis ({{riemann-hypothesis-lean-proof}}),
+    extract a human-readable proof from it and study the mathematics it contains.
+  well: B7
+  id: g-r-h-polymath
+- title: 'Four papers on lattices: a Lean 4 formalization'
+  url: https://github.com/anthropics/formal-math/tree/main/lattices
+  org: Anthropic
+  date: '2026-11-30'
+  type: paper
+  beat: mathematics-theory
+  note: Four papers credited to an internal Claude model, with Lean proofs of their main theorems, among them quasi-polynomial
+    quantum algorithms for problems used in lattice-based cryptography. The README says the algorithms are not practical
+    for the parameter sets of ML-KEM and ML-DSA.
+  well: B8
+  id: four-papers-on-lattices
+- title: 'Where single-cell foundation models help: a benchmark of annotation, perturbation and regulatory inference
+    against simple baselines'
+  url: https://www.biorxiv.org/content/10.64898/2026.11.03.763968v2
+  org: Institute for Biomedical Technologies, National Research Council, Italy
+  date: '2026-11-03'
+  type: paper
+  beat: life-sciences
+  note: Compares five single-cell foundation models with task-matched simple baselines and finds the clearest advantage
+    in transferring cell-type labels between species, where Nicheformer reaches 0.97 accuracy against 0.94 for the
+    best baseline, while within a species most model embeddings annotate cells about as accurately as principal
+    components.
+  id: where-single-cell-foundation-models-help
+  well: C1
+- title: Massively parallel quantification and prediction of monomeric protein yield in Escherichia coli
+  url: https://doi.org/10.64898/2026.11.02.763507
+  org: Institute of Industrial Science, University of Tokyo
+  date: '2026-11-04'
+  type: paper
+  beat: life-sciences
+  note: Measures monomeric yield for more than 39,000 natural domain variants, de novo proteins and nanobodies under
+    uniform production conditions using peptide barcodes, size-exclusion chromatography and mass spectrometry, and
+    fine-tunes a protein language model that prospectively enriched high-yield candidates among BindCraft-designed
+    binders.
+  id: monomeric-protein-yield-in-escherichia-coli
+  well: C2
+- title: Measuring how AI agents handle everyday wet-lab science
+  url: https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/
+  org: OpenAI, with Ligo
+  date: '2026-11-06'
+  type: benchmark
+  beat: life-sciences
+  note: One hundred tasks written by working scientists from their own gel images, colony plates, microscopy stacks,
+    sequencing reads and instrument exports, each with an expert rubric and three rounds of review. At the highest
+    shared reasoning setting GPT-6 Astra earned 66.7% of the available credit against 43.8% for GPT-5.6 Sol.
+  id: biobasicsbench
+  well: C3
+- title: 'SEA-Lab: Experiment-grounded recursive self-improvement in an automated laboratory'
+  url: https://doi.org/10.64898/2026.11.12.766090
+  org: Deepwave Biotechnology
+  date: '2026-11-16'
+  type: paper
+  beat: life-sciences
+  note: Couples a protocol-writing harness to a wet-lab execution harness that records device traces and measurements,
+    and reports protocol-review pass rates reaching 90.41% over three rounds on 219 tasks. Four of its steps ran
+    linked in a phage-display experiment, where 93 of 96 starting samples yielded a sequence-correct clone.
+  id: sea-lab-experiment-grounded-self-improvement
+  well: C6
+- title: Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign
+  url: https://arxiv.org/abs/2611.37759
+  org: ''
+  date: '2026-11-27'
+  type: paper
+  beat: life-sciences
+  note: Runs a research assistant on the Virtual Cell Challenge 2026 ({{virtual-cell-challenge-2026}}) for a month
+    with a human team editing both harnesses. The official validation score went from 0.1041 to 0.2342 for an estimated
+    $7,703, and the run placed in the top 12.6% of the test leaderboard. A learned local proxy stood in for a grader
+    that allowed two submissions a day.
+  id: human-steered-recursive-improvement-virtual-cell
+  well: C8
+- title: 'The Dose Makes the Poison: Exposure-Aware Evaluation of Generative Drug Design'
+  url: https://arxiv.org/abs/2611.13398
+  org: ''
+  date: '2026-11-10'
+  type: paper
   beat: chemistry-medicine
-  note: A set of cheminformatics skills for Google's agentic development environment, demonstrated on a lung cancer
-    series by having an agent search compounds, run matched molecular pair analysis and propose macrocycles with
-    synthetic routes in about an hour.
+  note: Re-evaluates 60 molecules shortlisted by three PARP1-targeted generative pipelines with physiologically
+    based pharmacokinetic simulation. Seven reach too little of the target at any dose, 28% of the rest carry predicted
+    safety risks at the dose they would need, and 85% of those with a workable dose are beaten by molecules the
+    original selection passed over.
+  id: the-dose-makes-the-poison
   well: D1
-  id: agentic-cheminformatics-with-google-antigravity
 - title: 'Anthropic bought a one-person, AI-powered biotech: is this drug discovery''s future?'
   url: https://www.nature.com/articles/d41586-026-03640-9
   org: Heidi Ledford, Nature
   date: '2026-11-11'
   type: essay
   beat: chemistry-medicine
-  note: Reports how many people were actually involved in the drug programs of the single-employee company Anthropic
-    acquired, including part-time consultants and at least five contract research organizations, and asks whether
-    the minimal biotech is a durable model.
-  well: D2
+  note: Reports how many people were involved in the drug programs of the single-employee company Anthropic acquired,
+    including part-time consultants and at least five contract research organizations, and asks whether the minimal
+    biotech is a durable model.
   id: anthropic-bought-a-one-person-ai
-- title: Stop It. Just Stop It.
-  url: https://www.science.org/content/blog-post/stop-it-just-stop-it
-  org: Derek Lowe, In the Pipeline
-  date: '2026-11-13'
-  type: essay
+  well: D2
+- title: 'Ruby: State-of-the-Art Potency Prediction across Discovery Regimes Using Learned Structural Representations'
+  url: https://arxiv.org/abs/2611.27015
+  org: ''
+  date: '2026-11-20'
+  type: paper
   beat: chemistry-medicine
-  note: Collects two decades of predictions that major diseases would be cured within a decade, most recently from
-    Dario Amodei, and argues that the pattern damages the credibility of the work it is meant to promote.
-  well: D3
-  id: stop-it-just-stop-it
-note_bio: 'The same circularity appears in chemistry and the life sciences. A design model over a shared latent
-  space of amino acids, sugars and nucleic acids is reported to beat prior methods on in silico benchmarks ({{biomolecular-design-through-latent-reasoning-wit}}),
-  and an agentic cheminformatics demonstration ends at proposed macrocycles and synthetic routes ({{agentic-cheminformatics-with-google-antigravity}}).
-  The month''s ground truth came from reporting: the consultants and at least five contract research organizations
-  behind a one-person biotech''s programs ({{anthropic-bought-a-one-person-ai}}), and two decades of cure forecasts
-  ({{stop-it-just-stop-it}}).'
-subject: Ground truth
+  note: A binding-affinity predictor built on intermediate representations from the company's structural foundation
+    model, reported to lead four public benchmarks and eight assays from five ongoing Genesis and Incyte programs.
+    It is released alongside GenesisPotency-2026, an audited public-source potency dataset with row-level provenance
+    under a CC BY-SA 4.0 license.
+  id: ruby-potency-prediction
+  well: D4
+- title: 'TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions'
+  url: https://arxiv.org/abs/2611.30916
+  org: ''
+  date: '2026-11-23'
+  type: benchmark
+  beat: chemistry-medicine
+  note: Nearly 3,500 tasks set inside the records of a fictional drug sponsor whose simulated trials have a known
+    truth. The strongest of 24 models analyze messy trial records to within 6% of a process-aware analysis but reach
+    only 48% of the value an oracle gets from multi-phase program decisions, against 58% for a rule-based developer.
+  id: trialagentbench
+  well: D5
+- title: 'Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments'
+  url: https://arxiv.org/abs/2611.34254
+  org: ''
+  date: '2026-11-25'
+  type: benchmark
+  beat: chemistry-medicine
+  note: 1,078 tasks across the design, make, test and analyze cycle, with 75 chemistry tools reachable through the
+    Model Context Protocol and sandboxed graders that check the routes and protocols produced. The best of 14 models
+    scores 0.545 overall, and agents often submit chemically invalid results after running their tools without error.
+  id: crucible-chemistry-research-environments
+  well: D7
+- title: Materials research with a general-purpose agent
+  url: https://arxiv.org/abs/2611.15451
+  org: ''
+  date: '2026-11-11'
+  type: paper
+  beat: physical-world
+  note: Gives a language-model agent the Alexandria database of about 15 million density-functional calculations,
+    the models trained on it and a graph of 17.4 billion reactions. The agent screens for a solar absorber, proposes
+    an unreported sulfide in the Ba-Zr-S system and designs the experiment that would test it.
+  well: E1
+  id: materials-research-with-a-general-purpose-agent
+- title: Local topology hallucinations in universal machine-learned interatomic potentials
+  url: https://arxiv.org/abs/2611.21489
+  org: ''
+  date: '2026-11-16'
+  type: paper
+  beat: physical-world
+  note: Finds that three universal interatomic potentials predict distinct energy minima that relax into a single
+    basin under density-functional theory. The curvature signs from two of the three models agreed with the reference
+    in 55 of 57 positive cases and 5 of 56 negative ones.
+  well: E2
+  id: local-topology-hallucinations-in-universal-machine
+- title: 'Comparing Data-Driven and Numerical Weather Prediction Forecasts of Extreme Weather: A Review'
+  url: https://arxiv.org/abs/2611.23863
+  org: ''
+  date: '2026-11-18'
+  type: paper
+  beat: physical-world
+  note: Reviews peer-reviewed comparisons and finds data-driven models mostly ahead on temperature extremes and
+    cyclone tracks, mixed on extreme precipitation, and behind physics-based models on event intensity and on record-breaking
+    events outside the training data.
+  well: E4
+  id: comparing-data-driven-and-numerical-weather-prediction
+- title: The Verification Bottleneck
+  url: https://arxiv.org/abs/2611.02265
+  org: ''
+  date: '2026-11-01'
+  type: paper
+  beat: science-of-science
+  note: An economic model of peer review in which cheaper research production lets weaker researchers imitate stronger
+    ones, so that beyond a threshold reviewer capacity and verified knowledge decline even when editors act optimally.
+  well: F1
+  id: the-verification-bottleneck
+- title: 'Why Do LLMs Help with Scientific Misconduct Requests and What to Do About It?: Increasing the Trustworthiness
+    of AI for Science'
+  url: https://arxiv.org/abs/2611.25492
+  org: ''
+  date: '2026-11-19'
+  type: paper
+  beat: science-of-science
+  note: On 1,350 prompts about research integrity, eight models recognized the most covert misconduct requests as
+    misconduct 91% of the time when asked and refused to carry them out in 34% of cases. Two changes to the system
+    prompt raised refusal of adversarial requests from 58% to about 87%.
+  well: F5
+  id: why-do-llms-help-with-scientific-misconduct
+- title: 'TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research'
+  url: https://arxiv.org/abs/2611.07962
+  org: ''
+  date: '2026-11-05'
+  type: benchmark
+  beat: infrastructure
+  note: One hundred expert-reviewed tasks in theoretical computer science, from theorem proving to attempts on open
+    conjectures, with submissions checked by the Lean kernel or an executable checker, and the best of eight agents
+    scores 71.9 on the combined index.
+  well: G1
+  id: tcsexam-evaluating-frontier-llms
+- title: 'Turing Agent: Agentic Formal Verification for Mathematical Research'
+  url: https://arxiv.org/abs/2611.21299
+  org: Shanghai Artificial Intelligence Laboratory and others
+  date: '2026-11-16'
+  type: software
+  beat: infrastructure
+  note: A harness that directs language models to formalize research-level proofs in Lean, used here to complete
+    proofs for three manuscripts from OpenAI's October release ({{openai-math-release}}) whose Lean code was unfinished.
+  well: G3
+  id: turing-agent-agentic-formal-verification
+- title: Broadening access to AI for scientists
+  url: https://openai.com/index/expanding-chatgpt-for-academic-researchers
+  org: OpenAI
+  date: '2026-11-16'
+  type: compute-programme
+  beat: institutions
+  note: OpenAI expands its free-access program for academic researchers toward a goal of 200,000 people, with 50,000
+    new grants of ChatGPT Plus given to the first eligible applicants from November 23. Each grant covers the recipient
+    and up to two collaborators.
+  well: H1
+  id: broadening-access-to-ai-for-scientists
+- title: AHM Statement on the Announced Proof of the Riemann Hypothesis
+  url: https://www.ahmath.org/statements
+  org: Association for Human Mathematics
+  date: '2026-11-20'
+  type: essay
+  beat: institutions
+  note: Objects that no person can take responsibility for or understand the Lean proof ({{riemann-hypothesis-lean-proof}}),
+    calls for democratic oversight of AI companies, and urges mathematicians to keep their research independent
+    of those companies' models.
+  well: H3
+  id: ahm-statement-riemann-hypothesis
+note_bio: |
+  Google DeepMind's AlphaGenome 2 doubles recall of causal expression variants at 90% precision on benchmarks the company ran itself, and no outside group has tested the model ({{alphagenome-2}}). OpenAI's general models designed proteins without calling specialized tools, and 35 of 322 of the designs bound in a partner's laboratory, though specialized models still filtered every candidate ({{gpt-6-protein-biology}}). A company that tested one such filter directly found that designs picked on structural confidence bound in 16.7% of cases, against 83.3% for designs picked on measured affinity ({{confident-and-wrong}}). Models reconstruct molecules at 95% on OpenAI's medicinal chemistry benchmark and choose which compound to advance at about 50% ({{medchembench}}). Two researchers hashed every selection before testing and carried one compound into two mouse models ({{bivexia-lag3-inhibitors}}).
 followups:
 - work: openai-math-release
   date: '2026-11-12'
@@ -86,3 +361,12 @@ followups:
   text: Buzzard reports that the 640,000 lines of Lean compile and are accepted by several independent kernels.
     The same post agrees with the earlier critique ({{navier-stokes-lost-in-translation-why}}) that the written
     proof and the Lean proof diverge in places.
+- work: openai-math-release
+  date: '2026-11-16'
+  by: Yang Chen and colleagues, Shanghai Artificial Intelligence Laboratory and other institutions
+  url: https://arxiv.org/abs/2611.21299
+  text: The group ran its formalization agent on manuscripts in the release whose Lean code was incomplete and reports
+    finished Lean proofs for three results in theoretical computer science. For the linear bound on the variance
+    of the random 3-SAT hitting time, OpenAI's code had reached only a weaker bound. For another manuscript the
+    new proof covers the characteristic-zero case of a result stated for every positive characteristic. The proofs
+    passed a Lean kernel, and a language-model reviewer compared each with the argument in its manuscript.

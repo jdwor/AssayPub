@@ -18,7 +18,7 @@ url: https://www.anthropic.com/research/how-researchers-use-claude
 license: ''
 beat: science-of-science
 edition: '005'
-well: F1
+well: F2
 tier: lead
 importance: Major
 novelty: New evidence
@@ -52,7 +52,8 @@ claims:
     the field.
   status: unverified
   note: Model output. The inputs include the survey responses of 528 grant applicants, most of them in the life
-    and health sciences, applied to all fields. The authors call these "illustrative scenarios, not forecasts".
+    and health sciences, and the model applies those responses to every field. The authors call these "illustrative
+    scenarios, not forecasts".
 - claim: If AI performed every non-physical research step, fields with little physical work would reach about 15–16
     times the current pace and laboratory fields 3–4 times.
   status: unverified
@@ -80,4 +81,4 @@ The final section estimates how much faster research could go. With current capa
 
 The session data cover consumer plans only, so enterprise and institutional use is missing. The survey went to 1,813 applicants to Anthropic's grant programs, and 528 completed it. The appendix says they are "drawn primarily from biological and medical sciences and lean toward computational research", and the report says they "are likely more intensive AI users than the typical scientist". The authors note that idea generation is hard to classify and may be undercounted.
 
-Google's study of Gemini use ({{ai-in-science-early-insights}}) also finds that data analysis is the largest use, that computer science is overrepresented relative to its number of researchers, and that the health sciences are underrepresented.
+Google's study of Gemini use ({{ai-in-science-early-insights}}) also finds that data analysis is the largest use, that computer science is overrepresented relative to its number of researchers, and that the health sciences are underrepresented. OpenAI's study of verified academic scientists, published eleven days after this one ({{science-at-the-frontier-chatgpt}}), finds reading and knowledge acquisition to be the largest use of ChatGPT, at 27.7% of the average scientist's messages.
