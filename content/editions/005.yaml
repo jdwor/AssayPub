@@ -10,7 +10,7 @@ period:
 - '2026-11-01'
 - '2026-11-30'
 published: '2026-12-01'
-status: draft
+status: pilot
 funnel:
   scanned: 18106
   relevant: 742
