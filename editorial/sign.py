@@ -52,10 +52,14 @@ def mark_reviewed(text):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("edition", help="edition slug, e.g. 001")
-    ap.add_argument("--editor", required=True, help="the signing editor's name, as it should appear")
+    ap.add_argument("--editor", help="the signing editor's name, as it should appear (default: editor in site.yaml)")
     ap.add_argument("--skip-quote-check", action="store_true", help="sign without re-checking quotations")
     ap.add_argument("--dry-run", action="store_true", help="list the assessments that would be signed and stop")
     args = ap.parse_args()
+    if not args.editor:
+        args.editor = (yaml.safe_load((ROOT / "site.yaml").read_text()) or {}).get("editor") or ""
+    if not args.editor:
+        sys.exit("No editor named. Pass --editor, or set `editor` in site.yaml.")
 
     path = ROOT / "content" / "editions" / f"{args.edition}.yaml"
     if not path.exists():

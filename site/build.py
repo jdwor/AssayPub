@@ -381,7 +381,8 @@ def main():
         ctx.setdefault("card_url", f"{site['url']}/{card}" if site.get("url") else root + card)
         ctx.setdefault("card_alt", f"{site['name']} No. {of['number']}, {of['period_label']}: the edition's plate of selected and shortlisted works.")
         ctx.setdefault("page_url", f"{site['url']}/{path.removesuffix('index.html')}" if site.get("url") else "")
-        out.write_text(env.get_template(template).render(root=root, path=path, **ctx).replace("@root/", root))
+        out.write_text(env.get_template(template).render(root=root, path=path, **ctx)
+                       .replace("@root/", root).replace("@contact", site.get("contact") or ""))
 
     # An edition is read in order, like an issue of a journal: its cover (the contents), the editorial, the list
     # of selected works, their assessments by well, the shortlist, and then the cover of the edition after it.

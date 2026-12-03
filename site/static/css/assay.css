@@ -107,6 +107,11 @@ a.d:focus-visible { outline-offset: 5px; }
 .colophon { margin: 0 var(--gut); padding-bottom: 1.6rem; }
 .colophon a:hover, .colophon a:focus-visible { color: #fff; }
 
+/* The mail icon on the charter: an envelope drawn in the running text's own color and size. */
+.nobr { white-space: nowrap; }
+.mail { display: inline-block; vertical-align: -0.12em; line-height: 0; padding: 0.15em 0.2em; }
+.mail svg { width: 1.15em; height: auto; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
 /* The label for a well. Fixed to the viewport, so showing it never moves the page. */
 .tip { position: fixed; left: 0; top: 0; z-index: 30; display: grid; gap: 0.25rem; width: max-content; max-width: min(23rem, calc(100vw - 1rem)); background: var(--ink); color: #fff; padding: 0.6rem 0.75rem 0.65rem; pointer-events: none; }
 .tip[hidden] { display: none; }
@@ -117,10 +122,13 @@ a.d:focus-visible { outline-offset: 5px; }
 /* Touch. A finger covers a label set beside the well, so the label becomes a bar along the bottom of the window.
    The first touch of a well shows it; the bar is the link to the work. */
 .tip.bar { top: auto; bottom: 0; right: 0; width: auto; max-width: none; pointer-events: auto; grid-template-columns: minmax(0, 1fr) auto; gap: 0.2rem 1rem; align-items: center;
-  padding: 0.75rem clamp(1.2rem, 3vw, 2.8rem) calc(0.8rem + env(safe-area-inset-bottom, 0px)); }
+  padding: 0.75rem clamp(1.2rem, 3vw, 2.8rem) calc(0.8rem + env(safe-area-inset-bottom, 0px));
+  max-height: 48vh; overflow-y: auto; overscroll-behavior: contain; }
 .tip.bar > :not(.open) { grid-column: 1; }
-.tip.bar .t { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.tip.bar .m { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* The title is printed whole: it is the only place on a phone where a work's full title is read before opening it.
+   The byline under it is held to two lines so that it cannot outgrow the title. */
+.tip.bar .t { overflow-wrap: break-word; }
+.tip.bar .m { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: break-word; }
 .tip.bar .open { display: block; grid-column: 2; grid-row: 1 / span 3; font-family: var(--sans); font-weight: 900; font-size: 2rem; line-height: 1; color: var(--cover); }
 .tip.bar .open::before { content: ""; position: absolute; inset: 0; }
 

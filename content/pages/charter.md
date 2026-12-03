@@ -34,3 +34,7 @@ Assay does not accept payment for coverage.
 ## Status
 
 Assay is a pilot, and no edition has yet been reviewed by an editor.
+
+## Contact
+
+Built by Jordan Dworkin. Feedback and suggestions are <span class="nobr">welcome:&nbsp;<a class="mail" href="mailto:@contact" aria-label="Send feedback by email"><svg viewBox="0 0 24 18" aria-hidden="true" focusable="false"><rect x="0.9" y="0.9" width="22.2" height="16.2" rx="1.2"/><path d="M1.4 2.2 12 10.2 22.6 2.2"/></svg></a></span>
