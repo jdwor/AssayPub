@@ -72,16 +72,22 @@ body.cover-page { background: var(--cover); }
 .d.short::after { content: ""; width: 24%; height: 24%; border-radius: 50%; background: var(--ink); }
 .d.sel { background: var(--ink); border-color: var(--ink); transform: scale(0.78); }
 .d.lead { background: var(--ink); border-color: var(--ink); box-shadow: 0 0 0 3px var(--cover), 0 0 0 5.5px var(--ink); transform: scale(0.88); }
-a.d { transition: background-color 0.12s, border-color 0.12s; }
 a.d:hover, a.d:focus-visible, .d.hot { background: #fff; border-color: var(--ink); }
 a.d:focus-visible { outline-offset: 5px; }
 
 .items { display: flex; flex-wrap: wrap; gap: 0.1rem 1.3rem; align-items: baseline; min-width: 0; }
-.items .topic { flex-basis: 100%; opacity: 0.75; margin-bottom: 0.2rem; }
-.items .topic:hover, .items .topic:focus-visible { opacity: 1; text-decoration: underline; text-underline-offset: 0.2em; }
+/* The underline is always there and only changes color, so that it can wait the same twentieth of a second as the
+   titles' highlight (see .item below). */
+.items .topic { flex-basis: 100%; opacity: 0.75; margin-bottom: 0.2rem; text-decoration-line: underline; text-decoration-color: transparent; text-underline-offset: 0.2em;
+  transition: opacity 0s 0.05s, text-decoration-color 0s 0.05s; }
+.items .topic:hover, .items .topic:focus-visible { opacity: 1; text-decoration-color: currentColor; }
 .item { font-weight: 500; font-size: 1rem; line-height: 1.25; overflow-wrap: anywhere; }
 .item.lead { font-weight: 900; font-size: 1.18rem; letter-spacing: -0.015em; }
 .item i { font: 800 0.74rem var(--sans); font-stretch: 78%; font-style: normal; margin-right: 0.3rem; }
+/* A title and its well change only once the pointer has stayed, or stayed away, for a twentieth of a second. The
+   titles are stacked edge to edge and invert whole, so without this a pointer on the edge between two of them
+   makes both, and their wells, flash. */
+.item, a.d { transition: background-color 0s 0.05s, color 0s 0.05s, border-color 0s 0.05s; }
 .item:hover, .item:focus-visible, .item.hot { background: var(--ink); color: var(--cover); }
 .none { font-style: italic; opacity: 0.7; }
 
@@ -422,6 +428,8 @@ a.d:focus-visible { outline-offset: 5px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
+  .item, a.d { transition: background-color 0s 0.05s, color 0s 0.05s, border-color 0s 0.05s !important; }   /* a pause, not motion */
+  .items .topic { transition: opacity 0s 0.05s, text-decoration-color 0s 0.05s !important; }
 }
 
 .rate { margin-top: 0.8rem; }
